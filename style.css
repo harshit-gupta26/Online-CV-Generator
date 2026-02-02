@@ -1,0 +1,265 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.form-section,
+.cv-section {
+  background: white;
+  padding: 20px;
+  width: 50%;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+button {
+  padding: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* ATS-friendly CV */
+.cv-section h1 {
+  margin-bottom: 5px;
+}
+
+.cv-section h3 {
+  border-bottom: 1px solid #000;
+  margin-top: 15px;
+}
+
+#ai-suggestions {
+  margin-top: 15px;
+  background: #eef;
+  padding: 10px;
+}
+
+/* ATS-Friendly Templates */
+.classic {
+  font-family: Arial, sans-serif;
+}
+
+.modern {
+  font-family: Calibri, sans-serif;
+}
+
+.minimal {
+  font-family: "Times New Roman", serif;
+}
+
+/* Keep ATS-safe layout */
+.cv-section {
+  line-height: 1.5;
+}
+
+/* Print Friendly Mode */
+.print-mode body {
+  background: white;
+}
+
+.print-mode .form-section,
+.print-mode button,
+.print-mode select {
+  display: none;
+}
+
+.print-mode .cv-section {
+  width: 100%;
+  box-shadow: none;
+  border: none;
+  color: black;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .form-section,
+  button,
+  select {
+    display: none !important;
+  }
+
+  .cv-section {
+    width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+}
+
+/* --- Global Styles --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9; /* Light theme background */
+  color: #333; /* Dark text for readability */
+  padding: 20px;
+  line-height: 1.5;
+}
+
+h2,
+h3,
+h4 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* --- Container --- */
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* For responsive wrapping */
+}
+
+/* --- Form Section --- */
+.form-section {
+  flex: 1 1 300px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs and Textareas */
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #fefefe;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+/* Buttons */
+button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-right: 5px;
+  margin-bottom: 10px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* AI Suggestions Box */
+#ai-suggestions {
+  background-color: #e6f0ff;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* --- CV Preview Section --- */
+.cv-section {
+  flex: 1 1 300px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cv-section h1 {
+  margin-bottom: 5px;
+  font-size: 1.8rem;
+}
+
+.cv-section p {
+  margin-bottom: 15px;
+}
+
+.cv-section h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  padding-bottom: 3px;
+}
+
+.cv-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+.cv-section li {
+  margin-bottom: 6px;
+}
+
+/* --- ATS-Friendly Templates --- */
+.classic {
+  font-family: Arial, sans-serif;
+}
+.modern {
+  font-family: Calibri, sans-serif;
+}
+.minimal {
+  font-family: "Times New Roman", serif;
+}
+
+/* --- Print-Friendly Mode --- */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+  .form-section,
+  button {
+    display: none;
+  }
+  .cv-section {
+    width: 100%;
+  }
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  input,
+  textarea,
+  select,
+  button {
+    font-size: 0.9rem;
+  }
+}

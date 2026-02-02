@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Online CV Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Online CV Generator</h2>
+
+    <div class="container">
+      <!-- INPUT FORM -->
+      <div class="form-section">
+        <h4>Select Template</h4>
+        <button onclick="setTemplate('classic')">Classic</button>
+        <button onclick="setTemplate('modern')">Modern</button>
+        <button onclick="setTemplate('minimal')">Minimal</button>
+
+        <h4>Choose Text Color</h4>
+        <input
+          type="color"
+          id="textColor"
+          value="#333333"
+          onchange="changeTextColor()"
+        />
+
+        <h4>Choose Heading Color</h4>
+        <input
+          type="color"
+          id="headingColor"
+          value="#007bff"
+          onchange="changeHeadingColor()"
+        />
+
+        <h3>Enter Your Details</h3>
+
+        <h4>Select Job Role</h4>
+        <select id="jobRole" onchange="applyJobMode()">
+          <option value="">-- Choose Role --</option>
+          <option value="frontend">Frontend Developer</option>
+          <option value="backend">Backend Developer</option>
+          <option value="fullstack">Full Stack Developer</option>
+          <option value="fresher">Fresher / Student</option>
+        </select>
+
+        <input type="text" id="name" placeholder="Full Name" />
+        <input type="email" id="email" placeholder="Email" />
+        <input type="text" id="phone" placeholder="Phone Number" />
+
+        <textarea id="summary" placeholder="Professional Summary"></textarea>
+
+        <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+
+        <textarea id="education" placeholder="Education"></textarea>
+
+        <textarea id="experience" placeholder="Experience"></textarea>
+
+        <button onclick="showSuggestions()">AI Resume Suggestions</button>
+        <button onclick="togglePrintMode()">Print-Friendly Mode</button>
+        <button onclick="downloadCV()">Download PDF</button>
+
+        <div id="ai-suggestions"></div>
+      </div>
+
+      <!-- CV PREVIEW -->
+      <div class="cv-section" id="cv">
+        <h1 id="cv-name">Your Name</h1>
+        <p id="cv-contact">Email | Phone</p>
+
+        <h3>Professional Summary</h3>
+        <p id="cv-summary"></p>
+
+        <h3>Skills</h3>
+        <ul id="cv-skills"></ul>
+
+        <h3>Education</h3>
+        <ul id="cv-education"></ul>
+
+        <h3>Experience</h3>
+        <ul id="cv-experience"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  </body>
+</html>
